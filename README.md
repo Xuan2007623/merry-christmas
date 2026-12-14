@@ -5,6 +5,8 @@
 
 没有依赖、没有构建步骤，三个文件就是一个完整的页面。
 
+**在线看** → <https://xuan2007623.github.io/merry-christmas/>
+
 ![预览](preview.jpg)
 
 ## 打开
@@ -44,8 +46,12 @@ python -m http.server 8080
 
 ## 部署
 
-直接把 `merry-christmas/` 这个文件夹拖到 Netlify Drop、Vercel 或 GitHub Pages 就行，
-不需要构建。想改副标题或年份，编辑 `index.html` 里的 `.hero__sub` 那一行。
+已经部署在 GitHub Pages：
+<https://xuan2007623.github.io/merry-christmas/>
+（仓库：<https://github.com/Xuan2007623/merry-christmas>）
+
+改了代码以后 `git push` 到 `main`，Pages 会自动重新构建；也可以把 `merry-christmas/` 文件夹拖到 Netlify Drop、Vercel 等任何静态托管。
+想改副标题或年份，编辑 `index.html` 里的 `.hero__sub` 那一行。
 
 ## 文件
 
